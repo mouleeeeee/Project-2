@@ -1,0 +1,39 @@
+body{
+   background-color: antiquewhite;
+}
+.title{
+    color:yellowgreen;
+    text-align: center;
+    padding: 10px;
+    position:relative;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container img{
+    width: 80%;
+    height:auto;
+    border-radius: 10px;
+}
+
+.container div{
+    width: 200px;
+    padding: 10px;
+    flex-basis: 30%;
+}
+.container img{
+    animation: img;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes img{
+    0%{
+        transform: scale(1.1);
+    }
+    50%{
+        transform: scale(0.8);
+    }
+}
